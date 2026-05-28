@@ -1,0 +1,22 @@
+# Generated files
+.next
+next-env.d.ts
+node_modules
+dist
+build
+coverage
+.env
+.env.*
+
+# Lock files
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# IDE
+.vscode
+.idea
+
+# Test results
+test-results
+playwright-report

@@ -1,0 +1,5 @@
+{
+  "entry": ["app/**/page.tsx", "app/**/layout.tsx"],
+  "project": ["app/**/*.{ts,tsx}", "*.ts"],
+  "ignoreDependencies": ["tailwindcss"]
+}
